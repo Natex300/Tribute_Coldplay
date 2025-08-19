@@ -1,0 +1,79 @@
+html{
+    font-family: Helvetica;
+    background-color: rgb(74, 65, 77);
+    color: rgba(247, 246, 246, 0.911);
+    background-image: url(img/OIP\ \(3\).webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.main-title{
+    color: #dfcdda;
+    font-size: 100px;
+    background-image:url(img/OIP.webp); 
+    padding: 50px;
+    text-align: center;
+    font-style: oblique;
+    margin-top: 5px;   
+    background-position: center;
+     border-radius: 30px;
+      text-shadow: #000 3px 2px 3px;
+    
+}
+.main-paragraph{
+    font-style: italic;
+}
+.container{
+    max-width: 1100;
+    background-color: rgb(37, 35, 46);
+    position: relative;
+    margin: 40px;
+    margin-top:auto;
+    margin-bottom: auto;
+    padding: 20px 50px;
+}
+.bold{
+    font-weight: bold;
+    color:#9e5e96;
+}
+.featured-image{
+    text-align: center;
+    margin-top: 30px;
+}
+.biography-container{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-bottom: 1px dashed #d15589 ;
+}
+.quotes-container {
+ background-color: #463644;
+ padding: 30px;
+}
+
+.quotes-container blockquote{
+ color:rgb(238, 234, 234);
+ font-size: 30px;
+}
+.quotes-container p{
+    font-weight: bold;
+    color: #ebe0e0;
+}
+.curiosities-container{
+ padding: 25px 0;
+ margin: 25px;
+border-bottom: 1px dashed #d15589;
+}
+.curiosities-container li{
+    height: 30px;
+}
+.img-bold{
+  font-weight: bold;
+  text-align: center;
+}
+.moreinfo-container a{
+ color:#f36fe1
+}
+
+
+       /* Sejam Bem vindos ao meu novo projeto */
